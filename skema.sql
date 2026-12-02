@@ -1,6 +1,3 @@
--- Skema Database: Aplikasi Pendataan Kondisi dan Dukungan Siswa (Ruang Peduli Siswa)
--- Dibuat berdasarkan spesifikasi Laporan Uji Asesmen XI RPL C - Fabian Ahnaff Albar
-
 CREATE DATABASE IF NOT EXISTS db_pendataan_siswa;
 USE db_pendataan_siswa;
 
